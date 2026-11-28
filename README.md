@@ -2,6 +2,10 @@
 
 A local document question-answering portfolio project. Upload PDF, DOCX or TXT files, retrieve relevant passages and inspect their sources. An optional OpenAI-compatible language model generates answers grounded in the retrieved text.
 
+## Interactive demo
+
+[Open the browser demo](https://veronickabyckowa-afk.github.io/ai-document-assistant/) (available after GitHub Pages is enabled). This separate static version supports local text extraction and BM25 retrieval, without a backend or LLM generation. PDF and DOCX parsers are loaded from a CDN. Uploaded data is held in browser memory until reload; use non-sensitive samples.
+
 ## Features
 - PDF page extraction, DOCX paragraph extraction and UTF-8 text ingestion.
 - Local document library with persistent SQLite storage.
